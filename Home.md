@@ -3,8 +3,8 @@
 Welcome to the eclipse-asciidoctor-editor wiki!
 
 # What is the main purpose for this project / plugin?
-To have an easy to use asciidoctor editor which is able to show a preview which is nearly rendered
-as original output from asciidoctor gradle plugin.
+To have an easy to use asciidoctor editor which is able to show a very fast preview which is nearly rendered
+as output from asciidoctor gradle plugin.
 
 # Examples Screenshots
 ## Document with enable TOC and quick outline (v0.5.0)
