@@ -1,0 +1,44 @@
+:toc:
+:toclevels: 4 
+
+== Text editor
+
+=== Syntax highlighting 
+Wellknown asciidoctor keywords (e.g. :icons:, :include.. etc)
+  Colors can be customized. Also additional defaults for dark theme exists.
+
+=== Tooltips
+Many highlighted parts have also a tooltip with an offline description and link to online documentation
+
+=== Outline and Quickoutline 
+
+Both outline implementations will show
+  - Headlines
+  - Includes (double click opens file)
+
+=== Includes
+There exists a hyperlinking for include parts, just hover mouse and press `CTRL+left mouse button`
+
+== Preview
+
+=== WYSWYG
+Save your edited asciidoctor document and the ascii doctor preview will immediately been refreshed
+
+=== Imagesdir auto scan
+Images are tried to identify by scanning upwards to last adoc file and automatically scan for `imagesDir`
+
+=== Splitting
+Vertical or horizontal splitted Text and Preview on same Editor
+
+== Toolbar actions
+
+=== Table wizard
+
+=== Code block templates
+
+=== TOC
+Possibility to toggle TOC on/off in output view
+
+=== Other
+- Jump to top of previewe
+- Open temporary asciidoc preview in external browser
