@@ -1,5 +1,5 @@
 # Version 0.5.0
-## Document with enable TOC and quick outline
+## Document with enabled TOC and quick outline
 ![image](https://raw.githubusercontent.com/de-jcup/eclipse-asciidoctor-editor/master/asciidoctor-editor-other/images/asciidoctor-screenshot-TOC-navigation-0.5.0.png)
 
 # Version 0.2.0 (alpha)
