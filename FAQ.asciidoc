@@ -1,0 +1,12 @@
+= Initial installation slow, updates fast ?
+
+The initial installation takes a long time, but updates are extreme fast - why?
+
+The editor has big dependencies:
+
+- complete jruby
+- complete asciidoctor (ruby gems) + asciidoctorj (1.5.6)
+- fat css styles for font-awesome and co.
+
+But those dependencies are packaged into additional plugins which are stable and will normally NOT be updated!
+So updates will only download newer editor plugin versions, which are pretty small
