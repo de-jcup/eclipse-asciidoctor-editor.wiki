@@ -1,0 +1,1 @@
+There exists a [YouTube Video playlist](https://www.youtube.com/playlist?list=PLaBYAz_I_8tFByQ7EWnemjZgx7q-quDyp) where some of the plugin features are shown.
