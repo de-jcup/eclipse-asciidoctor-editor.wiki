@@ -2,6 +2,8 @@
 :toc-title:
 :toclevels: 9
 
+toc::[]
+
 = PlantUML not working
 
 image::https://user-images.githubusercontent.com/11644753/39388377-e2b41568-4a7f-11e8-8633-2e4206b0abc2.png[]
