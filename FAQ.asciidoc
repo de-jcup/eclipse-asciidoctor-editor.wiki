@@ -1,3 +1,13 @@
+:toc: macro
+:toc-title:
+:toclevels: 9
+
+= PlantUML not working
+image::https://user-images.githubusercontent.com/11644753/39388377-e2b41568-4a7f-11e8-8633-2e4206b0abc2.png[]
+
+PlantUML needs graphviz installed on your machine. More information can be found at
+https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/47
+
 = Initial installation slow, updates fast ?
 
 The initial installation takes a long time, but updates are extreme fast - why?
