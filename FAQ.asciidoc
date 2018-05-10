@@ -4,6 +4,11 @@
 
 toc::[]
 
+= How can I install the plugin?
+
+Use the eclipse marketplace client and search for `asciidoc` or open https://marketplace.eclipse.org/content/asciidoctor-editor
+
+
 = PlantUML not working
 
 image::https://user-images.githubusercontent.com/11644753/39388377-e2b41568-4a7f-11e8-8633-2e4206b0abc2.png[]
