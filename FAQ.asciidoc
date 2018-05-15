@@ -26,11 +26,13 @@ https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/47
 
 The initial installation takes a long time, but updates are extreme fast - why?
 
-The editor has big dependencies:
+`AsciiDoctor editor` is an `feature` which contains following `plugins`:
 
-- complete jruby
-- complete asciidoctor (ruby gems) + asciidoctorj (1.5.6)
-- fat css styles for font-awesome and co.
+- `asciidoctor-editor-plugin`
+- `asciidoctor-editor-libs` (complete jruby, complete asciidoctor (ruby gems) + asciidoctorj (1.5.6))
+- `asciidoctor-editor-css` (fat css styles for font-awesome and co.)
 
-But those dependencies are packaged into additional plugins which are stable and will normally NOT be updated!
-So updates will only download newer editor plugin versions, which are pretty small
+At installation time all parts of the `feature` are automatically installed, so you got always all dependencies.
+
+The big dependencies are packaged inside `libs` and `css` plugins which are pretty stable. So normally no newer versions are available.
+The logic of `Asciidoctor Editor` is kept inside `asciidoctor-editor-plugin`. So bugfixes, new features etc. normally lead only to a newer `asciidoctor-editor-plugin` version which is pretty small
