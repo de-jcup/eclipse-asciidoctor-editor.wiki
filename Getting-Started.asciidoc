@@ -1,0 +1,26 @@
+NOTE: This page is currently under construction and will describe how you can start
+easily with a new document. etc.
+
+= About
+The editor is just an editor, but with some nice toolbar actions, code completion, syntax highlighting and .. last but not least a great preview function.
+
+= Installation
+Just open Eclipse Marketplace client, type "asciidoc" inside search filter. After the editor appears in results just  install it..
+
+= How to use
+HINT: You can use the editor in any perspective or project you like!
+
+== Simple standalone files
+See https://youtu.be/Y2ODe5kqR1s[YouTube Video] for a short intro how to create simple standalone asciidoc files with
+editor
+
+== Professional agile project documentation
+When you want to document your software project in a modern and agile way (IMHO) this is the correct setup:
+
+- Use same repository as your software project for code and documentation. So when you check out a tag /version of your code you will always get the corresponding documentation for it...
+- Document always only in a text format and do NOT use any binary format (e.g. word etc.). Of course I prefer `asciidoctor`.
+- Use multi project structures and create an own sub project containing documentation only. Maven and Gradle are giving great support for it.
+- Integrate documentation into your CI tool chain. For asciidoctor I prefer https://asciidoctor.org/docs/asciidoctor-gradle-plugin/
+- 
+- 
+
