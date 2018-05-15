@@ -5,7 +5,7 @@ easily with a new document. etc.
 The editor is just an editor, but with some nice toolbar actions, code completion, syntax highlighting and .. last but not least a great preview function.
 
 = Installation
-Just open Eclipse Marketplace client, type "asciidoc" inside search filter. After the editor appears in results just  install it..
+Please see https://github.com/de-jcup/eclipse-asciidoctor-editor/wiki/FAQ#how-can-i-install-the-plugin[FAQ]
 
 = How to use
 HINT: You can use the editor in any perspective or project you like!
