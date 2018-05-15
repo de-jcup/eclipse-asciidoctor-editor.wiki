@@ -21,6 +21,6 @@ When you want to document your software project in a modern and agile way (IMHO)
 - Document always only in a text format and do NOT use any binary format (e.g. word etc.). Of course I prefer `asciidoctor`.
 - Use multi project structures and create an own sub project containing documentation only. Maven and Gradle are giving great support for it.
 - Integrate documentation into your CI tool chain. For asciidoctor I prefer https://asciidoctor.org/docs/asciidoctor-gradle-plugin/
-- 
-- 
+- Use an editor which does a fast preview which is nearly the same as your documentation outcome of your builde chain (asciidoctor editor does this)
+
 
