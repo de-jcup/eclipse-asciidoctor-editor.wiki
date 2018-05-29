@@ -1,3 +1,9 @@
+:toc: macro
+:toc-title:
+:toclevels: 9
+
+toc::[]
+
 NOTE: This page is currently under construction and will describe how you can start
 easily with a new document. etc.
 
