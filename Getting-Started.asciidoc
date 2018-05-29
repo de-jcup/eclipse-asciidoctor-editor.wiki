@@ -30,5 +30,10 @@ When you want to document your software project in a modern and agile way (IMHO)
 - Use multi project structures and create an own sub project containing documentation only. Maven and Gradle are giving great support for it.
 - Use includes and seperate at least chapters into own files. If you want to have a very good template you can try out https://arc42.org/ . Look into the download section for the asciidoc variant. Just unzip the files and you got full structured documentation setup ready to start
 
+=== EGradle New Project Wizard with Asciidoctor Support
+With (upcoming) https://github.com/de-jcup/egradle/milestone/32?closed=1[EGradle 2.5] there is a new template introduced :"java-full-multiproject-with-asciidoctor" (see https://github.com/de-jcup/egradle/issues/346[#346]
+
+Using `EGradle New project wizard` with this template you will have a full working, out-of-the-box multi project setup with chapters, includes, examples and also a full working gradle setup.
+
 == Examples
 Take a look at https://github.com/de-jcup/eclipse-asciidoctor-editor/tree/master/asciidoctor-editor-other/testscripts for some examples.
