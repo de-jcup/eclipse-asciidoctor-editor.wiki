@@ -39,7 +39,10 @@ At installation time all parts of the `feature` are automatically installed, so 
 The big dependencies are packaged inside `libs` and `css` plugins which are pretty stable. So normally no newer versions are available.
 The logic of `Asciidoctor Editor` is kept inside `asciidoctor-editor-plugin`. So bugfixes, new features etc. normally lead only to a newer `asciidoctor-editor-plugin` version which is pretty small
 
-= How can I install native asciidoctor?
+= How can I use installed "native" asciidoctor?
+Please look at https://github.com/de-jcup/eclipse-asciidoctor-editor/wiki/Using-installed-asciidoctor[Using installed asciidoctor]
+
+= How can I install "native" asciidoctor?
 Please look at https://asciidoctor.org/docs/install-toolchain/ for detailed information
 
 ## In a nutshell:
