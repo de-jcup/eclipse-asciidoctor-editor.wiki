@@ -8,6 +8,8 @@ toc::[]
 
 Use the eclipse marketplace client and search for `asciidoc` or open https://marketplace.eclipse.org/content/asciidoctor-editor
 
+= How can I sync editor with internal preview?
+When preference `Link editor with internal preview` is enabled cursor movement to headlines and anchors inside editor will scroll to corresponding part in preview. This works also from outline view.
 
 = PlantUML not working
 
