@@ -8,3 +8,5 @@ To provide this with [Issue 147](https://github.com/de-jcup/eclipse-asciidoctor-
 
 Error output from installed asciidoctor instance will appear in Asciidoctor Console:
 ![Console ouptput on errors](https://user-images.githubusercontent.com/11644753/46732821-d671ba80-cc8e-11e8-916f-e5610b18ad99.png)
+
+**Be aware**: when you change the settings in preferences already opened editors will still use embedded variant, so you have to close them if you want to have the change.
