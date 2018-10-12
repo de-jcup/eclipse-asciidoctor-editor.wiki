@@ -48,3 +48,7 @@ image::https://user-images.githubusercontent.com/11644753/41840928-446dd63a-7867
 
 == Examples
 Take a look at https://github.com/de-jcup/eclipse-asciidoctor-editor/tree/master/asciidoctor-editor-other/testscripts for some examples.
+
+== Related Issues
+- https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/53[53 - Getting Started]
+- https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/67[67 - How to inline ASCII drawing]
