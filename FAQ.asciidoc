@@ -39,18 +39,20 @@ At installation time all parts of the `feature` are automatically installed, so 
 The big dependencies are packaged inside `libs` and `css` plugins which are pretty stable. So normally no newer versions are available.
 The logic of `Asciidoctor Editor` is kept inside `asciidoctor-editor-plugin`. So bugfixes, new features etc. normally lead only to a newer `asciidoctor-editor-plugin` version which is pretty small
 
+= How can I turn off/on building Asciidoctor preview?
+For *internal preview* the asciidoctor output cannot be turned off, but for *external preview* auto build can be configured in preferences and is turned off per default as shown in next picture.
+
+__ *But be aware:* When turning off the autobuild behaviour for external preview please remember to press F5 (manual rebuild of preview) in editor before pressing F5 inside your external browser view...__
+
+image::https://user-images.githubusercontent.com/11644753/47638483-f7774e00-db5e-11e8-81d4-5c2c8c895c0c.png[Preference example to disable auto build for external preview]
+
+More information can be found at issue https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/143[143]
+
 = How can I use installed "native" asciidoctor?
 Please look at https://github.com/de-jcup/eclipse-asciidoctor-editor/wiki/Using-installed-asciidoctor[Using installed asciidoctor]
 
 = How can I install "native" asciidoctor?
 Please look at https://asciidoctor.org/docs/install-toolchain/ for detailed information
-
-= How can I turn off/on building Asciidoctor preview?
-*External preview* auto build can be configured in preferences and is turned off per default.
-
-image::https://user-images.githubusercontent.com/11644753/47638483-f7774e00-db5e-11e8-81d4-5c2c8c895c0c.png[Preference example to disable auto build for external preview]
-
-More information can be found at https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/143[Issue 143]
 
 ## In a nutshell:
 - install ruby on your OS
