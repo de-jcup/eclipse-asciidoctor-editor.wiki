@@ -45,6 +45,13 @@ Please look at https://github.com/de-jcup/eclipse-asciidoctor-editor/wiki/Using-
 = How can I install "native" asciidoctor?
 Please look at https://asciidoctor.org/docs/install-toolchain/ for detailed information
 
+= How can I turn off/on building Asciidoctor preview?
+*External preview* auto build can be configured in preferences and is turned off per default.
+
+image::https://user-images.githubusercontent.com/11644753/47638483-f7774e00-db5e-11e8-81d4-5c2c8c895c0c.png[Preference example to disable auto build for external preview]
+
+More information can be found at https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/143[Issue 143]
+
 ## In a nutshell:
 - install ruby on your OS
 - execute `gem install asciidoctor`
