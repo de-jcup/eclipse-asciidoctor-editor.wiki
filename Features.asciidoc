@@ -39,6 +39,17 @@ Vertical or horizontal splitted Text and Preview on same Editor
 === TOC
 Possibility to toggle TOC on/off in output view
 
-=== Other
+=== Other actions
 - Jump to top of previewe
 - Open temporary asciidoc preview in external browser
+
+== Special Editors
+There exists some specialized editors coming with `AsciiDoctorEditor` and being based on it
+It still uses 
+
+=== Plantuml Editor
+Plantuml files can be directly shown in editor
+
+=== AsciiArt Editor
+Ditaa files can be viewed inside an editor.
+
