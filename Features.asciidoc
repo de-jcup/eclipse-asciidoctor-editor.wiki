@@ -33,6 +33,7 @@ Vertical or horizontal splitted Text and Preview on same Editor
 == Toolbar actions
 
 === Table wizard
+There is a short video at https://youtu.be/yq0l3WpPtHA explaining usage.
 
 === Code block templates
 
