@@ -59,3 +59,17 @@ Please look at https://asciidoctor.org/docs/install-toolchain/ for detailed info
 - execute `gem install asciidoctor`
 - execute `gem install asciidoctor-diagram`
 
+= Sometimes my includes cannot be resolved
+With https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/114 the resolving of include problems was fixed.
+With one exception: When somebody has not ONE base dir but multiple ones in ONE Project , onyl the first one will be resolved correctly. See <<base-dir-resolving,BaseDir resolving>>
+
+[[base-dir-resolving]]
+= Basedir resolving
+Asciidoctor editor does need to resolve correct basedir to work correctly.
+With Version 1.4.0 the editor will resolve for each project the base directory by simply inspecting the current opened
+editor file and - if not in cache - resolve the base directory by going upwards until no longer an .adoc file is found.
+At this position the editor will handle this as the base directory.
+
+Normally this does work well when you have a designated folder where your main asciidoc files are settled.
+If you have splittered your .adoc files around in one project the editor has problems to determine base folder and will
+fallback to treat those files as if they would be inside the calculated base folder. If you want to reset the base folder just close all editors for this project, open the wanted file and do a refresh operation. Than it will work again   
