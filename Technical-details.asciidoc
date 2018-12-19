@@ -1,8 +1,28 @@
+
+= Base dir
+
+== About 
+The base directory is used by asciidoctor to have a central ankerpoint to resolve pathes for includes, images, diagrams etc. On a normal document the base directory is simply the directory where the `main asciidoc file` resides and which does include all others.
+
+== Treatment in Editor
+So far so good, but the Asciidoctor Editor must show also included pages which are NOT inside base folder but normally
+on a deeper level.
+
+- Trying to define the asciidoctor file parent as the base dir will work fine on includes, which have relative pathes
+  from the current file, but fail on images, because they use a relative path from base dir and are defined for rendering the `main asciidoc file`.
+- On the other side: Trying to determine the really base directory and use it works well with images and diagrams but 
+  not with includes...
+
+=== So how to handle this?
+With https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/114[Issue 114] a hidden editor file was introduced which
+is setup in temporary folder and includes the wanted origin page on <<base-dir-resolving,resolved base directory>>. So it works well for images *and* includes.
+
+
 [[base-dir-resolving]]
-= Basedir resolving
+== Basedir resolving
 Asciidoctor editor does need to resolve correct basedir to work correctly.
-With Version 1.4.0 the editor will resolve for each project the base directory by simply inspecting the current opened
-editor file and - if not in cache - resolve the base directory by going upwards until no longer an .adoc file is found in parent folder. At this position the editor will handle this as the new base directory inside this project.
+With `Version 1.3.0` the editor will resolve for each project the base directory by simply inspecting the current opened
+editor file and - if not in cache - resolve the base directory by going upwards until no longer an `.adoc` file is found in parent folder. At this position the editor will handle this as the new base directory inside this project.
 
 Normally this does work well when you have a designated folder where al your main asciidoc files are settled for an eclipse project. But if you have splittered your .adoc files around in one project the editor has problems to determine base folder and will fallback to treat those files as if they would be inside the calculated base folder (which still works most times, but shows up some problems with includes or missing images etc.). 
 
