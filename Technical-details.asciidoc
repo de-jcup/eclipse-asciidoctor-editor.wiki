@@ -1,3 +1,12 @@
+:toc: macro
+:toc-title:
+:toclevels: 9
+
+toc::[]
+
+= Preview files
+With https://github.com/de-jcup/eclipse-asciidoctor-editor/milestone/17?closed=1[Milestone 1.3.0] respectively https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/169[Issue 169] you will find all temporary generated files based on your eclipse project at 
+`${tempFolder}/asciidoctor-editor-temp/project_${projectName}${projectHashCode}/` 
 
 = Base dir
 
