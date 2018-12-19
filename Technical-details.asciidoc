@@ -6,12 +6,11 @@ The base directory is used by asciidoctor to have a central ankerpoint to resolv
 
 == Treatment in Editor
 So far so good, but the Asciidoctor Editor must show also included pages which are NOT inside base folder but normally
-on a deeper level.
+on a deeper level. So we got following problem:
 
 - Trying to define the asciidoctor file parent as the base dir will work fine on includes, which have relative pathes
   from the current file, but fail on images, because they use a relative path from base dir and are defined for rendering the `main asciidoc file`.
-- On the other side: Trying to determine the really base directory and use it works well with images and diagrams but 
-  not with includes...
+- On the other side: Trying to <<base-dir-resolving,determine base directory>> and use it works well with images and diagrams but NOT with includes...
 
 === So how to handle this?
 With https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/114[Issue 114] a hidden editor file was introduced which
