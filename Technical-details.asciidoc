@@ -15,6 +15,7 @@ With https://github.com/de-jcup/eclipse-asciidoctor-editor/milestone/17?closed=1
 The base directory is used by asciidoctor to have a central ankerpoint to resolve pathes for includes, images, diagrams etc. On a normal document the base directory is simply the directory where the `main asciidoc file` resides and which does include all others.
 
 == Treatment in Editor
+=== The problem with the pathes
 So far so good, but the Asciidoctor Editor must show also included pages which are NOT inside base folder but normally
 on a deeper level. So we got following problem:
 
