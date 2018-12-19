@@ -61,14 +61,9 @@ Please look at https://asciidoctor.org/docs/install-toolchain/ for detailed info
 
 = Sometimes my includes cannot be resolved
 With https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/114 the resolving of include problems was fixed.
-With one exception: When somebody has not ONE base dir but multiple ones in ONE Project , only the first one will be resolved correctly. See <<base-dir-resolving,BaseDir resolving>>
+With one exception: When somebody has not ONE base dir but multiple ones in ONE Project , only the first one will be resolved correctly by cached base dir. 
 
-[[base-dir-resolving]]
-= Basedir resolving
-Asciidoctor editor does need to resolve correct basedir to work correctly.
-With Version 1.4.0 the editor will resolve for each project the base directory by simply inspecting the current opened
-editor file and - if not in cache - resolve the base directory by going upwards until no longer an .adoc file is found in parent folder. At this position the editor will handle this as the new base directory inside this project.
+To solve this, just press `F5` - or use `Refresh` button in toolbar. This will reset base dir resolving.
 
-Normally this does work well when you have a designated folder where al your main asciidoc files are settled for an eclipse project. But if you have splittered your .adoc files around in one project the editor has problems to determine base folder and will fallback to treat those files as if they would be inside the calculated base folder (which still works most times, but shows up some problems with includes or missing images etc.). 
+For technical details refer https://github.com/de-jcup/eclipse-asciidoctor-editor/wiki/Technical-details#basedir-resolving[BaseDir resolving].
 
-If you *want to reset the base folder* just open the wanted file in editor and just do a refresh operation. This will reset cached values and recalculate the base directory!
