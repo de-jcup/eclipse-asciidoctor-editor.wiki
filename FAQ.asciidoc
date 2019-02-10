@@ -11,6 +11,12 @@ Use the eclipse marketplace client and search for `asciidoc` or open https://mar
 = How can I sync editor with internal preview?
 When preference `Link editor with internal preview` is enabled cursor movement to headlines and anchors inside editor will scroll to corresponding part in preview. This works also from outline view.
 
+= Includes cannot be resolved
+Please press F5 inside editor or the "Refresh" button inside toolbar. This will recalculate base image pathes and more. Normally this solves the problem.
+
+This can happen for example when you switch between multiple eclipse projects containing asciidoc files.
+
+
 = PlantUML not working
 
 image::https://user-images.githubusercontent.com/11644753/39388377-e2b41568-4a7f-11e8-8633-2e4206b0abc2.png[]
