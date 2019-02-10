@@ -12,6 +12,13 @@ Use the eclipse marketplace client and search for `asciidoc` or open https://mar
 When preference `Link editor with internal preview` is enabled cursor movement to headlines and anchors inside editor will scroll to corresponding part in preview. This works also from outline view.
 
 = Includes cannot be resolved
+
+When you see in your preview something like:
+----
+Unresolved directive in -1808287729_hidden-editorfile_01_deployment.adoc - include::01_01_deployment_server.adoc[]
+Unresolved directive in -1808287729_hidden-editorfile_01_deployment.adoc - include::01_02_deployment_website.adoc[]
+----
+
 Please press F5 inside editor or the "Refresh" button inside toolbar. This will recalculate cached base path and more. Normally this solves the problem.
 
 This can happen for example when you switch between multiple eclipse projects containing asciidoc files.
