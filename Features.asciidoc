@@ -49,7 +49,9 @@ There exists some specialized editors coming with `AsciiDoctorEditor` and being 
 It still uses 
 
 === Plantuml Editor
-Plantuml files can be directly shown in editor
+Plantuml files can be directly shown in editor.
+
+It's possible to enable automatic storing your output images into your eclipse project. Per default the behaviour is turned off. But you can enable it inside preferences. See https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/166[#166] for details. 
 
 === AsciiArt Editor
 Ditaa files can be viewed inside an editor.
