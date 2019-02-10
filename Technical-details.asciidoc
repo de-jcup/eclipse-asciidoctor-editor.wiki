@@ -32,7 +32,7 @@ The temporary editor file is *outside* eclipse project. Asciidoctor is executed 
 
 The temporary file contains just another include which includes the real wanted editor file but from base dir root location!
 
-For example:
+For example we open "includer.adoc" inside editor
 ----
 /home/you/workspace/doc-project/
                                 main.adoc
@@ -43,7 +43,7 @@ For example:
                                 images/
                                     my-image.png
 ---- 
-will result in a temporary editor file which does contain
+This will result in a temporary editor file which does contain
 ----
 // origin :/home/you/workspace/doc-project/subfolder1/includer.adoc
 // editor :-$someId
