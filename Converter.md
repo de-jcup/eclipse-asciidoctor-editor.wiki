@@ -4,3 +4,7 @@ The feature is introduced together with `Asciidoctor Editor V1.4.0`
 
 ## Convertable formats
 Currently only markdown is supported. Files must be named `*.md` to be convertable, conersion is done with usage of https://github.com/bodiam/markdown-to-asciidoc
+
+## Versioning
+The plugin is independant and so got a own version number (but still major.minor.hotfix).
+It's deployed with asciidoctor version to bintray.
