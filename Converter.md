@@ -7,4 +7,6 @@ Currently only markdown is supported. Files must be named `*.md` to be convertab
 
 ## Versioning
 The plugin is independant and so got a own version number (but still major.minor.hotfix).
-It's deployed with asciidoctor version to bintray.
+It's deployed with asciidoctor version to bintray. 
+
+For git tagging the pattern "$major.minor.hotfix-converter" is used. So first version was "1.0.0-converter" tagged and can be found in releases.
