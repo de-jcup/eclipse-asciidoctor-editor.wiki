@@ -2,6 +2,14 @@ The optional plugin **Asciidoctor converter** is an AddOn which provide possibil
 
 The feature is introduced together with `Asciidoctor Editor V1.4.0`
 
+## How to use
+Here comes a short example, showing how to convert a complete folder _(of course you can do this with a single file too)_.
+### Select + Trigger action
+![Select in context menu](https://user-images.githubusercontent.com/11644753/56040786-78a25600-5d37-11e9-951c-4a926020b6b0.png)
+
+### Result
+![Result of converting a complete folder](https://user-images.githubusercontent.com/11644753/56040831-98397e80-5d37-11e9-99ba-360bcc76e326.png)
+
 ## Convertable formats
 Currently only markdown is supported. Files must be named `*.md` to be convertable, conersion is done with usage of https://github.com/bodiam/markdown-to-asciidoc
 
