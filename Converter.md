@@ -1,6 +1,6 @@
 The now included plugin **Asciidoctor converter** is an AddOn which provide possibilities to convert a selected file or even all convertable parts of an selected folder into `.adoc` files.
 
-The feature is introduced together with `Asciidoctor Editor V1.4.0`
+The feature was initial introduced together with `Asciidoctor Editor V1.4.0`
 
 ## How to use
 Here comes a short example, showing how to convert a complete folder _(of course you can do this with a single file too)_.
