@@ -7,3 +7,5 @@ Here some videos listed by content:
   https://youtu.be/Zk6QyBT55lw
 - Code assistence for includes, images etc.  
   https://youtu.be/Bu_NMmVSt8M
+- Outline ungrouped mode  
+  https://youtu.be/2KX0QQ7Z4u4
