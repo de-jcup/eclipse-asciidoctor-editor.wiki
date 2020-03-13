@@ -80,3 +80,6 @@ To solve this, just press `F5` - or use `Refresh` button in toolbar. This will r
 
 For technical details refer https://github.com/de-jcup/eclipse-asciidoctor-editor/wiki/Technical-details#basedir-resolving[BaseDir resolving].
 
+= My *.txt files are associated with Asciidoctor Editor
+Please look into https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/296. +
+There is a description how to change back file association of "*.txt" to normal text editor and also about the technical reasons why this happens initially after installation of Asciidoctor Editor.
