@@ -8,4 +8,4 @@ Here some videos listed by content:
 - Code assistence for includes, images etc.  
   https://youtu.be/Bu_NMmVSt8M
 - Outline ungrouped mode  
-  https://youtu.be/2KX0QQ7Z4u4
+  https://youtu.be/2KX0QQ7Z4u4, see [#288](https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/288) for details
