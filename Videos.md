@@ -5,3 +5,5 @@ Here some videos listed by content:
   https://youtu.be/o4qu_CI-ZS0 , see [#262](https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/262) for details
 - Editor linking headlines, multiple ways:  
   https://youtu.be/Zk6QyBT55lw
+- Code assistence for includes, images etc.  
+  https://youtu.be/Bu_NMmVSt8M
