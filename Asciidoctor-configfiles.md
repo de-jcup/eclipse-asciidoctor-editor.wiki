@@ -53,6 +53,12 @@ $myProjectRoot/
 $myProject
 ```
 
+#### Example
 
+Having a file  `/home/user1/testproject/.asciidoctorconfig.adoc` with
+```asciidoc
+:imagesdir: {asciidoctorconfigdir}/images
+```
 
+the asciidoc images directory attribute would be set to `/home/user1/testproject/images`
 
