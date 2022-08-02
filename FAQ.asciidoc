@@ -73,12 +73,20 @@ Please look at https://asciidoctor.org/docs/install-toolchain/ for detailed info
 - execute `gem install asciidoctor-diagram`
 
 = Sometimes my includes cannot be resolved
-With https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/114 the resolving of include problems was fixed.
-With one exception: When somebody has not ONE base dir but multiple ones in ONE Project , only the first one will be resolved correctly by cached base dir. 
 
-To solve this, just press `F5` - or use `Refresh` button in toolbar. This will reset base dir resolving.
+== "Empty" folders between
+The editors base directory resolution does simply search upside until it does not found Asciidoc files any longer. This is expected to be the base directory. If you have empty files inside this will break the resolution and the base directory is no longer calculated correctly.
+
+TIP: If you have such a problem, you can do following workaround: just add an empty .adoc file or a README.adoc into this folder.
+
+== Multiple base directories
+
+When somebody has not ONE base dir but multiple ones in ONE Project , only the first one will be resolved correctly by cached base dir. 
+
+TIP: To solve this, just press `F5` - or use `Refresh` button in toolbar. This will reset base dir resolving.
 
 For technical details refer https://github.com/de-jcup/eclipse-asciidoctor-editor/wiki/Technical-details#basedir-resolving[BaseDir resolving].
+
 
 = My *.txt files are associated with Asciidoctor Editor
 Please look into https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/296. +
