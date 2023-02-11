@@ -92,3 +92,13 @@ For technical details refer https://github.com/de-jcup/eclipse-asciidoctor-edito
 Please look into https://github.com/de-jcup/eclipse-asciidoctor-editor/issues/296. +
 
 There is a description how to change back file association of "*.txt" to normal text editor and also about the technical reasons why this happens initially after installation of Asciidoctor Editor.
+
+= My images are not shown inside editor preview
+Asciidoctor provides an image directory attribute: `imagesdir` (see https://docs.asciidoctor.org/asciidoc/latest/macros/images-directory/) 
+The editor tries to calculate the location of your images directory automatically.
+
+If this makes problems/is not correct, you can set `imagesdir` editor specific by defining one or more `.asciidoctorconfig.adoc`  files (see 
+https://github.com/de-jcup/eclipse-asciidoctor-editor/wiki/Asciidoctor-configfiles for the details).
+
+It is also possible to override this globally inside your eclipse preferences - see https://youtu.be/5OhWuJlMScA for a short video how to define global attributes. Here you can also override the `imagesdir` attribute - e.g. set an absolute path (it is only for the editor).
+
