@@ -3,6 +3,8 @@
 The asciidoc config file idea comes from the IntelliJ asciidoc plugin.
 You can read their description at https://intellij-asciidoc-plugin.ahus1.de/docs/users-guide/features/advanced/asciidoctorconfig-file.html
 
+## Video
+You will find a video about the feature at https://youtu.be/sCQai1q_TPg
 
 ## Details
 
